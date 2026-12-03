@@ -1,0 +1,8 @@
+
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+# Generated OHID data files
+data/raw/*.csv
+data/processed/*.csv
